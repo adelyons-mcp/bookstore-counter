@@ -1,0 +1,13 @@
+{
+  "name": "bookstore-counter",
+  "version": "1.0.0",
+  "description": "Ask about your bookstore: what sold, slow and dead stock, what to reorder, sections, vendors and returns due. Your own Bookstore Counter data, read-only; connect with a one-time code from the Bookstore Counter app. By Adelyons.",
+  "mcpServers": {
+    "bookstorecounter": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/bookstorecounter/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
