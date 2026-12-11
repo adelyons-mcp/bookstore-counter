@@ -16,7 +16,7 @@ gemini extensions install https://github.com/adelyons-mcp/bookstore-counter
 1. In the Bookstore Counter app, open **Settings (the stock card) → Connect an AI assistant** and tap Connect. You get an 8-character
    code that works once, for ten minutes.
 2. In Gemini CLI, run `/mcp auth bookstorecounter`. Your browser opens the authorize page; type the code.
-3. Ask in plain words. Tools: `sales_summary`, `slow_movers`, `find_titles`, `reorder_list`, `sections_summary`, `vendor_summary`, `returns_due`.
+3. Ask in plain words. Tools: `sales_summary`, `slow_movers`, `find_titles`, `reorder_list`, `sections_summary`, `vendor_summary`, `returns_due`, `set_shelf_talker`.
 
 Disconnect any time from the same screen in the app. Some apps include this with their paid plan
 or Pro; the app's Connect screen says so.
